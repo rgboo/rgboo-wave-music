@@ -1,0 +1,7 @@
+{
+  "name": "RGBOO Wave Music",
+  "version": "Windows v5.10.22 + Android v1.0.0",
+  "platform": "Windows Setup + Android APK",
+  "asset": "RGBOO-Wave-Music-Setup.exe + RGBOO-Wave-Music-Android-v1.0.0.apk",
+  "sha256": "APK 5ed197e73927369864c4eb376a5a90637812a7702830207c67546d96b916ba47"
+}
